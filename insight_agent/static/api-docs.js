@@ -1,0 +1,1 @@
+fetch('/openapi.json').then(r=>r.json()).then(s=>{document.getElementById('schema').textContent=JSON.stringify(s,null,2)}).catch(()=>{document.getElementById('schema').textContent='定义加载失败，请检查本机API服务。'});

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>推荐指标分析 Agent</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="page-header">
+      <div><p class="eyebrow">RECOMMENDATION ANALYTICS</p><h1>推荐指标分析 Agent</h1>
+        <p class="subtitle">用自然语言查看曝光、点击与 CTR，每次查询都能核对口径和 SQL。</p></div>
+      <span class="local-badge"><span class="dot"></span>本地运行</span>
+    </header>
+
+    <section class="query-panel panel" aria-labelledby="query-heading">
+      <div class="section-title"><h2 id="query-heading">你想了解什么？</h2><span class="small-note">Qwen2.5 · PostgreSQL</span></div>
+      <form id="query-form">
+        <label class="sr-only" for="question">指标分析问题</label>
+        <textarea id="question" maxlength="1500" rows="3" placeholder="例如：2021 年 6 月 25 日到 2021 年 7 月 6 日，各推荐位置的 CTR 是多少？" required></textarea>
+        <div class="form-footer"><p>请明确日期、指标和分组。CTR 按总点击 ÷ 总曝光计算。</p><button id="submit" type="submit">开始分析 <span aria-hidden="true">↗</span></button></div>
+      </form>
+      <div class="examples" aria-label="示例问题">
+        <button type="button" data-example="2021年6月25日到2021年7月6日，各推荐位置的CTR是多少">各推荐位置 CTR</button>
+        <button type="button" data-example="2021年6月25日到2021年7月6日，每天的曝光量是多少">每日曝光趋势</button>
+        <button type="button" data-example="2021年6月25日到2021年7月6日，总点击量是多少">总点击量</button>
+        <button type="button" data-example="帮我看看点击率">试试口径澄清</button>
+      </div>
+    </section>
+
+    <div id="progress" class="progress" hidden><span class="spinner" aria-hidden="true"></span><span>正在理解问题、校验 SQL 并执行查询…</span></div>
+    <div id="error" class="error-banner" role="alert" hidden></div>
+
+    <section id="result" class="panel result-panel" aria-labelledby="result-heading" hidden>
+      <div class="section-title"><h2 id="result-heading">分析结果</h2><span id="status" class="status-badge"></span></div>
+      <p id="message" class="result-message" aria-live="polite"></p>
+      <div id="spec" class="spec-grid" hidden></div>
+      <div id="table-wrap" class="table-wrap" hidden><table id="result-table"><thead></thead><tbody></tbody></table></div>
+      <p id="truncated" class="truncated" hidden>结果已达到返回上限，表中为截断数据。</p>
+      <div class="result-meta"><span id="timing"></span><span id="trace"></span></div>
+      <details id="sql-detail"><summary>查看执行 SQL</summary><pre id="sql"></pre></details>
+      <details id="attempt-detail"><summary>查看校验与修复过程</summary><div id="attempts"></div></details>
+    </section>
+
+    <section class="source-panel" aria-labelledby="source-heading">
+      <div class="source-icon" aria-hidden="true">i</div><div><h2 id="source-heading">数据与口径</h2>
+        <p id="source-description">使用公开的一点资讯新闻推荐样本：999 条展示、110 次点击，业务日期为 2021-06-25 至 2021-07-06。样本统计不代表完整线上流量。</p>
+        <p>推荐位置为项目派生分组：showPos 0–4 为前排、5–9 为中排、10 及以上为后排；这是演示规则，不是源数据的业务定义。支持曝光量、点击量和 CTR，按日或位置汇总。</p>
+        <p id="source-details" class="source-details"></p></div>
+    </section>
+    <footer>模型生成候选查询，程序验证指标、时间范围和授权视图；可修复错误最多重试一次。</footer>
+  </main>
+</body>
+</html>

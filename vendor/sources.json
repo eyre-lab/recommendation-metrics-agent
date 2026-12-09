@@ -1,0 +1,8 @@
+{
+  "repo": "https://github.com/langchain-ai/docs",
+  "commit": "9961951d272bb876ef753ba5cd2cd150d8cd16e0",
+  "url": "https://raw.githubusercontent.com/langchain-ai/docs/9961951d272bb876ef753ba5cd2cd150d8cd16e0/src/oss/langgraph/sql-agent.mdx",
+  "sha256": "1f83e585c4a295a9e045cd1781d939d5c5be33b5411438f0f016a13aaab32ff4",
+  "retrieved_at": "2026-12-01T08:31:31.421388+00:00",
+  "use": "Method reference only; application nodes independently implemented."
+}

@@ -1,0 +1,18 @@
+Microsoft MIND 数据许可来源说明
+
+官方主页：https://msnews.github.io/
+主页许可链接：https://github.com/msnews/MIND/blob/master/MSR%20License_Data.pdf
+原文下载：https://raw.githubusercontent.com/msnews/MIND/master/MSR%20License_Data.pdf
+原始 PDF 本地留档：data/mind/reference/MSR_License_Data.pdf
+
+本说明根据原文第 1、2 条作简要归纳，原始许可全文为准：数据可用于非商业、非营利研究、教学、个人实验，以及分析和测试。可以发表研究结果，但发表物不得包含数据集的实质部分。第 2 条不授权再分发数据集。
+
+本项目的完整 ZIP、原始 news.tsv/behaviors.tsv 以及数据副本只用于当前机器上的研究复现；源码交付不打包这些原始文件，不勾选网页协议，不使用任何机构凭证。其他复现者须自行阅读官方许可并从官方链接获取数据。
+
+旧 Azure Blob 公开下载地址在本次访问时返回 HTTP 409。下载使用官方 Recommenders 当前源代码指向的 Recommenders/MIND 镜像，并固定镜像仓库修订和文件 LFS SHA256，未将镜像访问描述成 Azure 成功下载。
+
+官方代码来源：https://github.com/recommenders-team/recommenders/blob/main/recommenders/models/newsrec/newsrec_utils.py
+镜像：https://huggingface.co/datasets/Recommenders/MIND
+固定修订：2115068f457b577f93a268fffe22373e45727d89
+
+此文件是数据来源和使用范围说明，不替代许可条款全文。

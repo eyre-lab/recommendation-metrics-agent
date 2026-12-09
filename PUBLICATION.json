@@ -1,0 +1,122 @@
+{
+  "publication_date": "2026-12-08",
+  "scope": "Public source edition with privacy, documentation, and packaging edits.",
+  "evaluation_notice": "Historical numeric summaries are retained without per-question questions, answers, evidence quotations, request traces, or real-data snapshots. No model evaluation was rerun for this publication. Reproduction scripts obtain or generate data locally.",
+  "measurement_check": "All JSON numeric, boolean, and null values and collection lengths unchanged in each redacted evaluation record.",
+  "redacted_files": [],
+  "publication_scope": "source, project-authored synthetic demos, and aggregate numeric results only",
+  "omitted_candidate_files": [
+    {
+      "path": "eval/cases.json",
+      "sha256": "498056ffd39e1f6b3e43c2612a9c8368e5323fe6b8fedffdbcfbe5ab37e0ffda"
+    },
+    {
+      "path": "eval/intent_diagnostics.json",
+      "sha256": "5a15a2bf783112fe54ed0f39fc59013f4ecb9b5bdb1b1b969572a0437dbd00db"
+    },
+    {
+      "path": "eval/results.final.json",
+      "sha256": "09ebd301994d043aff94857aec4ba72298b2dda57d5d2f9d79da3e8dea421c29"
+    },
+    {
+      "path": "eval/results.fixtures.json",
+      "sha256": "cbff8aae396ca1c214859c76d5c5aa5d87db242a3a49b6ceeb4ff40fb1be8560"
+    },
+    {
+      "path": "eval/results.real.json",
+      "sha256": "b45c2a3e933ae1060c9a3f1617d8df7b527aad95404af94e260824af8d3544aa"
+    },
+    {
+      "path": "eval/results.revision2.json",
+      "sha256": "0e310115b941821d9a312cb8b0eb80233774a97ea5a9f162939616d9cfca700f"
+    },
+    {
+      "path": "eval/v2/dev.json",
+      "sha256": "0612e88c0d0be1f84936cf7114ecf0bce735e5ee61779b4e00e7dac962140af8"
+    },
+    {
+      "path": "eval/v2/dev.smoke1.json",
+      "sha256": "084a72bf6539be39a9fc0c00a5b17bc1d6002ab3a82acc98806c9470b1840388"
+    },
+    {
+      "path": "eval/v2/dev.smoke2.json",
+      "sha256": "063e5dd787bcbeba83f3005df278001a444e744536001e7d55c05a646a521c13"
+    },
+    {
+      "path": "eval/v2/dev.smoke3.json",
+      "sha256": "1cda49e3062e48f744ce9d1d1051b11638d1f8383071882119e4c2e2e98ad009"
+    },
+    {
+      "path": "eval/v2/manifest.json",
+      "sha256": "6ef118d3ca7536ed1b05bb83ae455d274ce64c0dc99537fcf9bf6a514b2ac16b"
+    },
+    {
+      "path": "eval/v2/results.dev.final.analysis.json",
+      "sha256": "7958c3059a99824daf27d5d30be63462d471cd0440a4ea79958de0d52a8a7356"
+    },
+    {
+      "path": "eval/v2/results.dev.final.json",
+      "sha256": "41932151d676194f5a63d02a6686aca1088a89f4495ae24234a3012b57058033"
+    },
+    {
+      "path": "eval/v2/results.dev.v1.json",
+      "sha256": "e5ea1f8ead7c1f47f897edc7909cb9b3540bfe4642f95d252b004695cd47577c"
+    },
+    {
+      "path": "eval/v2/results.regression.v2_1.analysis.json",
+      "sha256": "158bf3858a42aef2d848ecb3da63a166b450d14afe34a7d6616bff68710b0b36"
+    },
+    {
+      "path": "eval/v2/results.regression.v2_1.json",
+      "sha256": "6d17133625a645076e10b01429500286517fe78a9a0c5747d279eaafb671241f"
+    },
+    {
+      "path": "eval/v2/results.test.analysis.json",
+      "sha256": "c9a97711555b37e46ee7aefeb14f6f9dd0182f58dca65c03488430d4b86fac40"
+    },
+    {
+      "path": "eval/v2/results.test.json",
+      "sha256": "d88896449ec99e7df25c6ba1a21741df30affa7e91ab2a6e6dc7c9fd1e8c48b9"
+    },
+    {
+      "path": "eval/v2/retrieval.test.json",
+      "sha256": "2da33bc5a5d7cb5da2f771221ad5f2727defb6a5e8f6d33a3c65524e78f4cf52"
+    },
+    {
+      "path": "eval/v2/test.json",
+      "sha256": "1fb69063e708b7ef12aca9e16406a82b3952cb406a60706f116e6859d9e6f1e4"
+    },
+    {
+      "path": "eval/v2/test_run_lock.json",
+      "sha256": "d9919130e5609482f57f5afba5e1459be96d488620c777d18c5a51fba4b6513b"
+    },
+    {
+      "path": "eval/v2/train.json",
+      "sha256": "f8183369f445ee0121f5562dd7338056200ca8af8b4f0826468788a4e655d7ec"
+    },
+    {
+      "path": "data/rec_daily.csv",
+      "sha256": "0216d4ccfe684f3cd687da477eef8950e7fcd0317725739b1b89c5e262af68dc"
+    },
+    {
+      "path": "data/source.json",
+      "sha256": "0464aa80c772c5fad459a133f26bf7414aa043644509e96b89e804dc147996b6"
+    },
+    {
+      "path": "data/mind/catalog.json",
+      "sha256": "e34ff39ebdae5ca3cae07bccf99c3920064c6b09fc5081c60f6b263eb7ba0eb9"
+    },
+    {
+      "path": "data/mind/rec_daily.csv",
+      "sha256": "bdf9eb22727c7c7e6648e85fe9da7d283399aee77f0aeec359e41de59d271e98"
+    },
+    {
+      "path": "data/mind/source.frozen.json",
+      "sha256": "9b9bff4f527f5eae315fcc3e119ecbbac94d9362d91e5f71fd8977c8a7957abd"
+    },
+    {
+      "path": "data/mind/source.json",
+      "sha256": "9b9bff4f527f5eae315fcc3e119ecbbac94d9362d91e5f71fd8977c8a7957abd"
+    }
+  ]
+}

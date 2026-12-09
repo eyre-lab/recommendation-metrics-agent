@@ -47,7 +47,7 @@ flowchart LR
 
 知识库包含 293 条文档：3 条指标、12 条 schema、238 条分类实体、40 条训练示例。BGE-M3 生成 1,024 维向量，Qdrant 余弦检索与 BM25 通过 RRF（k=60）融合；上下文预算为 3 条指标/schema、3 条示例、2 条实体。事实指标在 PostgreSQL 中计算，向量库保存知识与示例。[检索设计](docs/RETRIEVAL.md)
 
-MIND 原始数据受其研究许可约束，不随仓库发布；复现者须自行阅读上游许可并获取数据。仓库保留聚合快照、来源说明和合成测试样例，代码 MIT 不授予数据使用权。源日志时区未声明，按 `source_logged` 解释；候选点击标签比例不能直接代表生产 CTR。[数据卡](docs/DATA_CARD.md)
+MIND 原始数据受其研究许可约束，不随仓库发布；复现者须自行阅读上游许可并获取数据。仓库保留数据准备代码、来源说明和合成测试样例，真实聚合快照在本机重新生成，代码 MIT 不授予数据使用权。源日志时区未声明，按 `source_logged` 解释；候选点击标签比例不能直接代表生产 CTR。[数据卡](docs/DATA_CARD.md)
 
 ## 真实评测结果与限制
 
@@ -60,7 +60,7 @@ MIND 原始数据受其研究许可约束，不随仓库发布；复现者须自
 
 **首次封存没有支持 RAG 泛化提升的结论。后续成绩是已见测试题上的修复回归，不能当作新的独立测试成绩。** 修复后全部 60 题的计划/状态/结果等综合正确数分别为 54、59、59。三组均独立调用模型，检索组之间的差异也不能直接全部归因于修复。
 
-可审阅 [首次分析](eval/v2/results.test.analysis.json)、[修复回归分析](eval/v2/results.regression.v2_1.analysis.json)、[首次原始结果](eval/v2/results.test.json) 与 [回归原始结果](eval/v2/results.regression.v2_1.json)。公开结果保留原运行快照标识；路径等信息做发布脱敏，完整运行日志不随仓库发布。转换说明与原始/公开文件 SHA256 见 [公开发布说明](PUBLICATION.md)。[评测口径与局限](docs/EVALUATION_V2.md)
+可审阅 [历史汇总数值](eval/PUBLIC_RESULTS.json)、[评测口径](docs/EVALUATION_V2.md)和[公开范围](PUBLICATION.md)。逐题问题、SQL 回应、分析明细及运行日志仅在本机留存，未随仓库公开；读者不能仅凭汇总逐题审计原始实验。
 
 这些是开发者设计的模板题，不代表真实用户问题分布，也不是 Spider/BIRD 或推荐排序成绩。项目没有训练/微调模型，没有生产上线、多租户认证或分布式检索验证。历史 manifest 的 `catalog_sha256` 实际沿用 `source_sha256`，并非 catalog 文件指纹；`check_freeze` 核对的是正确的来源文件哈希。本次保留历史哈希并披露该元数据命名缺陷。
 
@@ -100,6 +100,8 @@ ollama list
 .\.venv\Scripts\python.exe -X utf8 scripts/prepare_mind.py
 .\.venv\Scripts\python.exe -X utf8 scripts/fetch_postgres.py
 .\.venv\Scripts\python.exe -X utf8 scripts/bootstrap_v2.py
+# 首次运行：从本机研究数据生成模板题与训练示例；不覆盖既有题集
+.\.venv\Scripts\python.exe -X utf8 eval/v2/build_cases.py
 .\.venv\Scripts\python.exe -X utf8 scripts/build_vector_index.py
 ```
 

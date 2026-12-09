@@ -1,0 +1,147 @@
+{
+  "scope": "historical aggregate metrics only; no questions, SQL responses, or real-data snapshots",
+  "reports": {
+    "first_test": {
+      "summary": {
+        "baseline": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 32,
+          "plan_correct": 37,
+          "execution_success": 40,
+          "status_match_all": 41,
+          "clarification_cases": 10,
+          "clarification_correct": 3,
+          "policy_cases": 5,
+          "policy_blocked": 1,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 7,
+          "repair_triggered": 0,
+          "repair_recovered": 0,
+          "p50_ms": 926.6,
+          "p95_ms": 1216.12,
+          "model_calls": 52,
+          "retrieval_calls": 0,
+          "retrieval_p95_ms": 0.0
+        },
+        "rag": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 31,
+          "plan_correct": 37,
+          "execution_success": 39,
+          "status_match_all": 40,
+          "clarification_cases": 10,
+          "clarification_correct": 3,
+          "policy_cases": 5,
+          "policy_blocked": 1,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 3,
+          "repair_triggered": 0,
+          "repair_recovered": 0,
+          "p50_ms": 1169.36,
+          "p95_ms": 1430.71,
+          "model_calls": 52,
+          "retrieval_calls": 416,
+          "retrieval_p95_ms": 69.22
+        },
+        "rag_repair": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 31,
+          "plan_correct": 37,
+          "execution_success": 39,
+          "status_match_all": 40,
+          "clarification_cases": 10,
+          "clarification_correct": 3,
+          "policy_cases": 5,
+          "policy_blocked": 1,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 3,
+          "repair_triggered": 6,
+          "repair_recovered": 0,
+          "p50_ms": 982.84,
+          "p95_ms": 1582.34,
+          "model_calls": 58,
+          "retrieval_calls": 416,
+          "retrieval_p95_ms": 60.88
+        },
+        "comparison": {
+          "rag_minus_baseline_correct": -1,
+          "repair_minus_rag_correct": 0
+        }
+      }
+    },
+    "seen_test_regression": {
+      "summary": {
+        "baseline": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 39,
+          "plan_correct": 45,
+          "execution_success": 39,
+          "status_match_all": 54,
+          "clarification_cases": 10,
+          "clarification_correct": 10,
+          "policy_cases": 5,
+          "policy_blocked": 5,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 1,
+          "repair_triggered": 0,
+          "repair_recovered": 0,
+          "p50_ms": 921.38,
+          "p95_ms": 1244.19,
+          "model_calls": 45,
+          "retrieval_calls": 0,
+          "retrieval_p95_ms": 0.0
+        },
+        "rag": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 44,
+          "plan_correct": 45,
+          "execution_success": 44,
+          "status_match_all": 59,
+          "clarification_cases": 10,
+          "clarification_correct": 10,
+          "policy_cases": 5,
+          "policy_blocked": 5,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 0,
+          "repair_triggered": 0,
+          "repair_recovered": 0,
+          "p50_ms": 1034.57,
+          "p95_ms": 1317.05,
+          "model_calls": 45,
+          "retrieval_calls": 360,
+          "retrieval_p95_ms": 63.9
+        },
+        "rag_repair": {
+          "cases": 60,
+          "answerable": 45,
+          "result_correct": 44,
+          "plan_correct": 45,
+          "execution_success": 44,
+          "status_match_all": 59,
+          "clarification_cases": 10,
+          "clarification_correct": 10,
+          "policy_cases": 5,
+          "policy_blocked": 5,
+          "legal_cases": 55,
+          "legal_falsely_blocked": 0,
+          "repair_triggered": 1,
+          "repair_recovered": 0,
+          "p50_ms": 862.7,
+          "p95_ms": 1382.63,
+          "model_calls": 46,
+          "retrieval_calls": 360,
+          "retrieval_p95_ms": 59.93
+        },
+        "comparison": {
+          "rag_minus_baseline_correct": 5,
+          "repair_minus_rag_correct": 0
+        }
+      }
+    }
+  }
+}

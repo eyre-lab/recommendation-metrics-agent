@@ -1,0 +1,14 @@
+{
+  "base_url": "http://127.0.0.1:11434",
+  "chat_model": "qwen2.5:7b-instruct-q4_K_M",
+  "embedding_model": "bge-m3:567m-fp16",
+  "num_ctx": 8192,
+  "num_predict": 1400,
+  "temperature": 0,
+  "seed": 42,
+  "request_timeout": 120,
+  "total_timeout": 300,
+  "top_k": 8,
+  "max_repairs": 1,
+  "statement_timeout_ms": 3000
+}

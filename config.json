@@ -1,0 +1,11 @@
+{
+  "base_url": "http://127.0.0.1:11434",
+  "chat_model": "qwen2.5:7b-instruct-q4_K_M",
+  "num_ctx": 4096,
+  "num_predict": 850,
+  "temperature": 0,
+  "seed": 42,
+  "request_timeout": 120,
+  "total_timeout": 300,
+  "max_repairs": 1
+}
